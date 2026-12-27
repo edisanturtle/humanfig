@@ -1,0 +1,9 @@
+description = "Ekstrak grammar poster referensi dan bangun desain orisinal satu sistem"
+prompt = """
+Pakai skill poster-style-transfer dari .agents/skills/poster-style-transfer/SKILL.md.
+Ekstrak Style Spec, tulis hard lock / soft lock / must-replace, bangun tema baru
+sebagai desain editable, lalu skor fidelity target minimal 85.
+Jangan menjiplak subjek, logo, atau copy referensi.
+
+Permintaan user: {{args}}
+"""

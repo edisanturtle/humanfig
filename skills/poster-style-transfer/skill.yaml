@@ -1,0 +1,5 @@
+name: "poster_style_transfer"
+title: "Poster Style Transfer — ekstrak grammar gaya visual"
+description: "Ekstrak grammar gaya poster/referensi (arketipe, grid, tipografi, hero, relasi warna, bahasa grafis, finishing) jadi Style Spec hard/soft/must-replace, lalu bangun desain orisinal satu sistem di FigCraft dan skor fidelity berbobot target 85. Adaptasi jiemianduan/poster-style-transfer (79 star, MIT)."
+category: "Work and knowledge"
+include_in_prompt: true
