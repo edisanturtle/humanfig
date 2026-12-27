@@ -1,0 +1,5 @@
+name: "vector_style_figcraft"
+title: "Vector Style FigCraft — ekstrak gaya jadi vektor editable"
+description: "Ekstrak gaya visual referensi menjadi vector_style_spec.json (stroke, fill, palet HEX, shape language, shading, viewBox/grid, hard locks), lalu rekonstruksi ilustrasi vektor asli bersih tanpa raster base64 untuk SVG atau layer FigCraft bertahap. Mode extract-vector-spec, svg-generate, figcraft-build."
+category: "Work and knowledge"
+include_in_prompt: true
