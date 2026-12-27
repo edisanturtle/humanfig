@@ -1,0 +1,5 @@
+name: "illustration_style_clone"
+title: "Illustration Style Clone — style spec + JSON prompt"
+description: "Ekstrak gaya ilustrasi/poster referensi menjadi style_spec.json (line work, shading, palet HEX, lighting, texture grain, composition, hard locks, replace content) dan JSON prompt terstruktur multi-reference. Mode style-spec, variable-template, generate-ready; cek brand/design project sebelum meminta palet."
+category: "Work and knowledge"
+include_in_prompt: true
